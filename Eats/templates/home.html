@@ -1,0 +1,203 @@
+{% extends "base.html" %}
+{% block content %}
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+
+    
+.navbar { 
+  display: flex;
+  width: 100%;
+  height: 70px;
+  align-items: center;                         
+  padding: 10px;       
+  background-color: rgb(255, 255, 255); 
+  padding: 12px;
+}
+
+.search-box input {
+  width: 400px;              
+  height: 48px;
+  padding: 10px 15px; 
+  border: none;              
+  border-radius: 30px;        
+  background-color: rgb(242, 242, 242);  
+  outline: none;       
+  font-size: 14px;         
+}
+
+.btn {
+  border: none;              
+  border-radius: 20px;       
+  padding: 10px 20px;        
+  cursor: pointer;          
+  font-size: 14px;
+  font-weight: 500;       
+  display: flex;              
+  align-items: center;
+  gap: 8px;                 
+}
+
+
+.yellow-btn {
+  background-color: #FCE000; 
+  color: #000;        
+  height: 48px;
+  width: 156px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 30px;
+  display: flex;
+  padding: 12px;
+}
+
+.gray-btn {
+  background-color: rgb(240, 240, 240);
+  color: #000;               
+  height: 48px;
+  width: 92.3px;
+  border-radius: 15px;
+}
+
+
+
+    .slider {
+      position: relative;
+      width: 1323px;
+      height: 250px;
+      overflow: hidden;
+    }
+    .slder{
+      position: relative;
+      width: 1320px;
+      height: 250px; 
+    }
+    .slides {
+      display: flex;
+      width: 430px;
+      height: 140px;
+      transition: transform 0.5s ease;
+      gap: 16px;
+      border-radius: 20px;
+    }
+    .slide {
+      min-width: 100%;
+      height: 100%;
+      border-radius: 16px;
+    }
+    .btn_prev{
+      position: absolute;
+      top: 16%;
+      background: white;
+      color: #000000;
+      font-size: 18px;
+      border-radius: 50%;
+    -webkit-box-shadow: -8px 10px 16px 2px rgba(149, 149, 149, 0.2);
+-moz-box-shadow: -8px 10px 16px 2px rgba(149, 149, 149, 0.2);
+box-shadow: -8px 10px 16px 2px rgba(149, 149, 149, 0.2);
+    }
+    .btn_next{
+      position: absolute;
+      top: 16%;
+      background: white;
+      color: #000000;
+      font-size: 18px;
+      border-radius: 50%;
+    -webkit-box-shadow: -8px 10px 16px 2px rgba(149, 149, 149, 0.2);
+-moz-box-shadow: -8px 10px 16px 2px rgba(149, 149, 149, 0.2);
+box-shadow: -8px 10px 16px 2px rgba(149, 149, 149, 0.2);
+    }
+    .btn_prev { left: -30px; }
+    .btn_next { right: -30px; }
+
+</style>
+<body class="flex flex-col items-center">
+    
+<nav class="navbar justify-between mb-[10px]">
+    <div class="flex gap-[16px] items-center">
+            <img class="h-[26px] mr-[30px] ml-[8px]" src="https://avatars.mds.yandex.net/get-bunker/128809/0efb578cd41a9939800311677e6f4f8a12f04e90/orig" alt="">
+  <div class="search-box">
+  <input type="text" placeholder="Eats xizmatida qidirish">
+  </div>
+  <button class="btn yellow-btn"><i class="fa-solid fa-location-arrow"></i>Manzilni kiriting</button>
+  </div>
+    <div class="flex items-center gap-[20px]">
+      <i class="fa-solid fa-globe text-xl" ></i>
+      <button class="btn gray-btn flex items-center justify-center">Kirish</button>
+    </div>
+</nav>
+
+
+<div class="slder">
+<div class="slider">
+    <div class="slides">
+      <img class="slide" src="https://avatars.mds.yandex.net/get-feeds-media/3683994/446ad0a7831b8c248db284e691276cf359dd1744/media-984-312" alt="">
+      <img class="slide" src="https://avatars.mds.yandex.net/get-feeds-media/3566719/0da455d9f3da073596bebba722e36e334a5e8321/media-984-312" alt="">
+      <img class="slide" src="https://avatars.mds.yandex.net/get-feeds-media/3954761/cad22bc9be70c2ed640bb68ff3664c75c29dfd3b/media-984-312" alt="">
+      <div class="slide" style="background: #3f51b5;">3 - Slayd</div>
+      <div class="slide" style="background: #03a9f4;">4 - Slayd</div>
+      <div class="slide" style="background: #4caf50;">5 - Slayd</div>
+      <div class="slide" style="background: #ff9800;">6 - Slayd</div>
+      <div class="slide" style="background: #795548;">7 - Slayd</div>
+    </div>
+</div>
+    <button class="btn_prev w-[48px] h-[48px] flex items-center justify-center"><i class="fa-solid fa-arrow-left"></i></button>
+    <button class="btn_next w-[48px] h-[48px] flex items-center justify-center"><i class="fa-solid fa-arrow-right"></i></button>
+</div>
+<div class="flex">
+  <h1 class="text-[20px] font-bold flex items-center justify-center mr-[570px]">Do'konlar</h1>
+  <h1 class="text-[20px] rounded-full p-[2px] w-28 text-lg flex items-center bg-gray-200 justify-center ml-[570px]">Hammasi</h1>
+</div>
+    <div class="flex items-center justify-center gap-[20px] mt-[20px]">
+        <div>
+            <div class="w-[315px] h-[157px] rounded-[25px] flex items-center justify-center bg-[#5fa085]">
+                <img class="w-[255px] rounded-[10px]" src="https://eda.yandex/images/1219753/241d346c002b7ba701f52c0c32c9bc6f.png" alt="">
+                
+            </div>
+            <h4 class="font-bold">Korzinka go</h4>
+            <p class="flex items-center text-[13px]"><img class="w-[14px] h-[14px]" src="https://avatars.mds.yandex.net/get-bunker/994123/2a1a24af54730d0678270e001f7c11df4c055a72/orig" alt=""> 30-59 daqiqa</p>
+        </div>
+        <div>
+            <div class="w-[315px] h-[157px] rounded-[25px] flex items-center justify-center bg-[#55a8d8]">
+                <img class="w-[255px] rounded-[10px]" src="https://avatars.mds.yandex.net/get-eda-images/9710863/88161f29-ab36-11ef-ad54-da7df84a6520/orig" alt="">
+                
+            </div>
+            <h4 class="font-bold">Korzinka go</h4>
+            <p class="flex items-center text-[13px]"><img class="w-[14px] h-[14px]" src="https://avatars.mds.yandex.net/get-bunker/994123/2a1a24af54730d0678270e001f7c11df4c055a72/orig" alt=""> 30-59 daqiqa</p>
+        </div>
+        <div>
+            <div class="w-[315px] h-[157px] rounded-[25px] flex items-center justify-center bg-[#d29a72]">
+                <img class="w-[255px] rounded-[10px]" src="https://eda.yandex/images/3507787/dd4028da401588419c805850557bb267.png" alt="">
+                
+            </div>
+            <h4 class="font-bold">Korzinka go</h4>
+            <p class="flex items-center text-[13px]"><img class="w-[14px] h-[14px]" src="https://avatars.mds.yandex.net/get-bunker/994123/2a1a24af54730d0678270e001f7c11df4c055a72/orig" alt=""> 30-59 daqiqa</p>
+        </div>
+        <div>
+            <div class="w-[315px] h-[157px] rounded-[25px] flex items-center justify-center bg-[#f1f1f1]">
+                <img class="w-[255px] rounded-[10px]" src="https://eda.yandex/images/3512826/e02392a5f97684e63750efce7bbe7220.png" alt="">
+                
+            </div>
+            <h4 class="font-bold">Korzinka go</h4>
+            <p class="flex items-center text-[13px]"><img class="w-[14px] h-[14px]" src="https://avatars.mds.yandex.net/get-bunker/994123/2a1a24af54730d0678270e001f7c11df4c055a72/orig" alt=""> 30-59 daqiqa</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+
+
+{% endblock %}
